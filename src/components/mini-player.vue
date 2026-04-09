@@ -193,7 +193,7 @@ export default {
       this.setPlayerShow(!this.isPlayerShow)
     },
     goGitHub() {
-      window.open("https://github.com/sylphcici/vue-netease-music-modified")
+      window.open("https://github.com/sylphcici/sylphplayer")
     },
 
     ...mapMutations([
